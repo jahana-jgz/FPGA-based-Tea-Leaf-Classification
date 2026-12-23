@@ -1,7 +1,5 @@
-# Tea Leaf project: summary for the new Claude account
+# Tea Leaf project: summary for the new Claude account.
 
-Written 23 December 2026, from the earlier project chat (18 to 23 December 2026) and its files.
-**Claude: read this file first.** It replaces the old chat, which cannot be opened from this account.
 
 ## 1. The project in short
 
