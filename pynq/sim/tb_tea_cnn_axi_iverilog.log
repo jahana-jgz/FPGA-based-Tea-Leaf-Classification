@@ -1,0 +1,10 @@
+tb_tea_cnn_axi.v + tea_cnn_axi.v + tea_cnn.v (Icarus Verilog 12), 2026-12-21
+==== tea_cnn_axi testbench: AXI4-Lite wrapper, 2 leaf images ====
+  ID, STATUS and COUNT after reset ok
+  WSTRB byte masking ok
+  image byte order (little endian, CHW) ok
+  image 0: score0 (ACCEPT) = 5013  score1 (REJECT) = -8759  class = ACCEPT  ok  (3244065 cycles, 325 polls, at   32.86 ms)
+  image 1: score0 (ACCEPT) = -2364  score1 (REJECT) = 454  class = REJECT  ok  (3244065 cycles, 325 polls, at   65.72 ms)
+tea_cnn_axi: 2 images through AXI (1 ACCEPT, 1 REJECT), 6150 AXI writes, 666 AXI reads, 0 errors
+*** TEST PASSED ***
+/mnt/project-files/pynq/rtl/tb_tea_cnn_axi.v:210: $finish called at 65722045000 (1ps)
